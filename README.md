@@ -1,6 +1,6 @@
 # Hello, GitHub! 👋
 
-I'm Pauline Nguyen, a product manager in the San Francisco Bay Area. At PayPal, I work on reporting and data products for Braintree merchants. I use AI coding tools to build prototypes and share what I learn along the way.
+I'm Pauline Nguyen, a product manager in the San Francisco Bay Area. Previously at Braintree, I worked on data products and AI experiences for Braintree merchants. I use AI coding tools to build prototypes and share what I learn along the way.
 
 ## What I'm building
 
